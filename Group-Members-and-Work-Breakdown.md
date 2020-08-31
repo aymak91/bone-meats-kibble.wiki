@@ -17,12 +17,11 @@
 
 ## September 1, 2020 (DAY 2) (MVPs 2 and 3)
 - Discuss matching algorithm and logic. - **All team members**
-- Add photo upload functionality with AWS. Test with seeded data. **Jordan Phan**
+- Add photo upload functionality with AWS. Test with seeded data. - **Jordan Phan**
 - Create Navbar for Dog Profile Index, Messaging App, Search, and Favorites. - **Daniel Gu**
 - Add search page that can filter through Dog Profiles. - **Alexander Mak**
--
--
--
+- Build matching algorithm on backend. - **Jaron Lee**
+- Build error pages. - **Kenneth Guan**
 
 ## September 2, 2020 (DAY 3) (MVP 3 and 4)
 - Test and confirm functionality of matching algorithm.
