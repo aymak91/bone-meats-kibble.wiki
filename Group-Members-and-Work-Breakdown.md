@@ -39,9 +39,6 @@
 
 
 ## September 4, 2020 (DAY 5)
-
-
-## September 5, 2020 (DAY 6)
 - Complete Production README.md - **Alexander Mak**
 - Refine CSS - **Daniel Gu**
 - Complete testing and debugging - **All team members**
