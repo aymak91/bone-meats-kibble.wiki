@@ -8,7 +8,7 @@ Backend:
   * Each user may have several separate profiles for each of their dogs
 * Express
 
-Frontend: React/Redux
+Frontend:
 * React/Redux
 * Node.js
 * AWS 3
