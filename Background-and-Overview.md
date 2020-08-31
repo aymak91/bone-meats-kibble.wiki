@@ -1,1 +1,6 @@
 # Background and Overview
+BoneMeatsKibble is an app inspired by CoffeeMeetsBagel that allows dog owners to make individual profiles for their dogs to meet other dogs and possibly even meet another significant woofer. The app will have the following main functionalities.
+* Owner profiles: Owners will have profiles for themselves and will be the one to post profiles for their dogs. However, because this app is mostly for dogs, the owner profile will be relatively simple and will not have data in the database stored for human character traits.
+* Dog profiles: Dogs will carry the most amount of columns in the database, allowing for various attributes such as gender, size, breed, and age. Multiple dogs can be created under the same owner.
+* Matching Algorithm: The app will attempt to suggest dogs to the current dog based on common attributes in the aforementioned traits. The owner can then decide whether to "like" that dog or not and if another owner likes the dog back then a match is made.
+* Messaging: After two dogs like each other and a mutual interest is established, the owners then get access to an exclusive live chat room where they can discuss a possible meeting for their two dogs and whatever else they wish to.
