@@ -1,1 +1,24 @@
 # Technologies and Technical Challenges
+
+
+## Technologies
+Backend:
+* MongoDB
+  * Used to store user information
+  * Each user may have several separate profiles for each of their dogs
+* Express
+
+Frontend: React/Redux
+* React/Redux
+* Node.js
+* AWS 3
+  * For hosting dog's profile images 
+
+## Technical Challenges
+* Creating a matching algorithm 
+* Fetching and querying database for matching profiles
+* Displaying individual profiles
+* Being able to toggle between a user's individual dog profiles
+
+
+
