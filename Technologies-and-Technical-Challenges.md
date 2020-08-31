@@ -16,11 +16,11 @@ Frontend:
 
 ## Technical Challenges
 * Creating a matching algorithm 
- * Surface level: match if two dogs 'like' each other
- * Other factors include location radius, matching traits / personalities 
+  * Surface level: match if two dogs 'like' each other
+  * Other factors include location radius, matching traits / personalities 
 * Fetching and querying database for matching profiles
 * Displaying individual profiles
- * Which profiles has priority / which are display first?
+  * Which profiles has priority / which are display first?
 * Being able to toggle between a user's individual dog profiles
 
 
