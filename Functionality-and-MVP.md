@@ -8,7 +8,6 @@ BoneMeatsKibble is an app where dogs can match and meet up with other dogs with 
 
 ## 2. Profile / Personality Questionnaire (CRUD)
     * Users are able to create, view, update and delete profiles
-    * Users are able to add questions anonymously
 
 ## 3. Matching algorithm (swipe left/ right)
     * Users can swipe or like profiles and swipe or dislike profiles.
