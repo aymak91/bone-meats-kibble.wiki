@@ -21,6 +21,8 @@ Frontend:
 * Fetching and querying database for matching profiles
 * Displaying individual profiles
   * Which profiles has priority / which are display first?
+* Importing and displaying a Map Api
+  * Displaying nearby parks
 * Being able to toggle between a user's individual dog profiles
 
 
