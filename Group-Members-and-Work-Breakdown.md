@@ -17,11 +17,12 @@
 
 ## September 1, 2020 (DAY 2) (MVPs 2 and 3)
 - Discuss matching algorithm and logic. - **All team members**
-- Add photo upload functionality with AWS. Test with seeded data. - **Jordan Phan**
+- Connect React User Auth frontend with MongoDB and confirm functionality with seeded data - **All team members**
+- Research on how to implement a map API. - **Jordan Phan**
 - Create Navbar for Dog Profile Index, Messaging App, Search, and Favorites. - **Daniel Gu**
-- Add search page that can filter through Dog Profiles. - **Alexander Mak**
+- Continue working on CSS. - **Alexander Mak**
 - Build matching algorithm on backend. - **Jaron Lee**
-- Build error pages. - **Kenneth Guan**
+- Add photo upload functionality with AWS. Test with seeded data. - **Kenneth Guan**
 
 ## September 2, 2020 (DAY 3) (MVP 3 and 4)
 - Test and confirm functionality of matching algorithm.
@@ -29,13 +30,15 @@
 - Build messaging app back end - **Jaron Lee**
 - Style messaging app CSS - **Alexander Mak**
 - Confirm messages are stored properly on MongoDB. Test with seeded data - **Kenneth Guan**
-- Research on how to implement a map API. - **Jordan Phan**
+- - **Jordan Phan**
+- Add search page that can filter through Dog Profiles.
 
 ## September 3, 2020 (DAY 4)
 - Discuss how to implement map API. - **All team members**
 - Implement mapping and location feature on backend for Dog Profiles. - **Jordan Phan** and **Jaron Lee**
 - Implement mapping and location feature on frontend for Dog Profiles - **Daniel Gu** and **Kenneth Guan**
 - Test and confirm functionality of messenging app. Add CSS to app. - **Alexander Mak**
+- Build error pages.
 
 
 ## September 4, 2020 (DAY 5)
