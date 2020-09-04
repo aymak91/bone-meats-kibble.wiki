@@ -43,13 +43,13 @@
 
 
 ## September 4, 2020 (DAY 5)
-- Test and confirm functionality of messenging app. Add CSS to app.
 - Build messenging app back end - **Jordan Phan** and **Kenneth Guan**
 - Continue working on front end for dog matches page - **Daniel Gu** and **Jaron Lee**
 - Continue working on CSS **Alexander Mak**
 
 
 ## September 5, 2020 (DAY 6)
+- Test and confirm functionality of messenging app. Add CSS to app.
 - Complete Production README.md - **Alexander Mak**
 - Refine CSS
 - Complete testing and debugging - **All team members**
