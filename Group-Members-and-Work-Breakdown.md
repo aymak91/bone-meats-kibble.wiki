@@ -34,15 +34,32 @@
 - Add search page that can filter through Dog Profiles. - **Jordan Phan**
 
 ## September 3, 2020 (DAY 4)
-- Discuss how to implement map API. - **All team members**
-- Implement mapping and location feature on backend for Dog Profiles. - **Jordan Phan** and **Jaron Lee**
-- Implement mapping and location feature on frontend for Dog Profiles - **Daniel Gu** and **Kenneth Guan**
-- Test and confirm functionality of messenging app. Add CSS to app. - **Alexander Mak**
-- Build error pages.
--Confirm messages are stored properly on MongoDB. Test with seeded data
+- Finish search/ filter page - **Jordan Phan**
+- Add pre-filled functionality on create dog modal form - **Jordan Phan**
+- Create seeded data - **Kenneth Guan**
+- Continue working on front end for dog matches page - **Daniel Gu** and **Jaron Lee**
+- Get heroku working - **Alexander Mak**
+- Fix page updates on Dog Profiles page - **Alexander Mak**
 
 
 ## September 4, 2020 (DAY 5)
+- Test and confirm functionality of messenging app. Add CSS to app.
+- Build messenging app back end - **Jordan Phan** and **Kenneth Guan**
+- Continue working on front end for dog matches page - **Daniel Gu** and **Jaron Lee**
+- Continue working on CSS **Alexander Mak**
+
+
+## September 5, 2020 (DAY 6)
 - Complete Production README.md - **Alexander Mak**
-- Refine CSS - **Daniel Gu**
+- Refine CSS
 - Complete testing and debugging - **All team members**
+
+
+## For Future
+- Discuss how to implement map API.
+- Implement mapping and location feature on backend for Dog Profiles. 
+- Implement mapping and location feature on frontend for Dog Profiles
+- Build error pages.
+- Confirm messages are stored properly on MongoDB. Test with seeded data
+
+
