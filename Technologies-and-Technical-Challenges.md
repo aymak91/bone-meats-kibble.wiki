@@ -11,7 +11,7 @@ Backend:
 Frontend:
 * React/Redux
 * Node.js
-* AWS 3
+* Amazon Web Service 3
   * For hosting dog's profile images 
 
 ## Technical Challenges
